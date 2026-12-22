@@ -1,6 +1,9 @@
 </main>
-<footer class="center">Footer . <?= date('Y') ?></footer>
+<footer class="center">Footer<sup>&trade;</sup> <?= date('Y') ?></footer>
+
+<script src="/scripts/themeSwitch.js"></script>
+
 
 </body>
-</htm
-l>
+</html>
+
