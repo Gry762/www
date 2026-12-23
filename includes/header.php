@@ -10,14 +10,6 @@
 <body>
 <main>
 <h1 class="center">Test <?= date('H:i') ?></h1>
-<p>Root </p>
-<p id="rootInfo"></p>
-<p>Saved</p>
-<p id="savedInfo"></p> 
-<p>Next </p>
-<p id="nextInfo"></p>
-<p>Value</p>
-<p id='value'><p/>
 
 
 
