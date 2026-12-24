@@ -9,13 +9,13 @@ $UStates = [
 $state = $_GET['state'] ?? '';
 $valid = array_key_exists($state, $UStates);
 
-error_log(var_export(['debug'=>$valid],true),3,'/root/www/www/log/debug.log');
+error_log(var_export(['debug'=>$valid],true),3,'/home/Gry762/Dev/www/log/debug.log');
 
-/*if (!$valid) {
+if (!$valid) {
 	http_response_code(404);
-	header('Location: /root/www/www/error_page/404.php');
-	exit;
-}*/
+	require_once '/home/Gry762/Dev/www/error_page/404.php';
+	//exit;
+}
 
 if ($state){
 	$population = $UStates[$state];

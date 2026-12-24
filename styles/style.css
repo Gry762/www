@@ -1,7 +1,7 @@
 html[data-theme="dark"]:root {
 --bg: #121212;
 --bg-elev: #171a21;
---text: #e6e8ee;
+--text: #ff8c00;
 --text-muted: #7b68ee;
 --accent: #6ea8fe;
 --border: #262b36;
@@ -43,11 +43,12 @@ body {
  color:var(--text); 
   transition: background .3s ease, color .3s ease;
   display: flex; 
-  flex-direction:column;
+  flex-direction: column;
+  justify-content: center;
 }
 main{
     
-flex:1;    
+flex: 1;
     
 }
 .center{
@@ -63,4 +64,30 @@ footer{
 color: var(--text-muted);
 }
 
+.div-grid{
+display:grid;
+grid-template-columns: repeat(3, 1fr);
+min-width: 100%;
+}
+.label-col{
+grid-column: 1;
+text-align: right;
+padding-right: 5px;
+margin-top: 10px ;
+}
+input-col{
+grid-column: 2/4;
+margin-top: 10px;
+}
+
+.btn-send{
+color:green;
+}
+
+.el-center{
+display: grid;
+place-items: center;
+margin-top: 5px ;
+
+}
 
