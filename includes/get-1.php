@@ -7,6 +7,16 @@ $UStates = [
 ];
 
 $state = $_GET['state'] ?? '';
+$valid = array_key_exists($state, $UStates);
+
+error_log(var_export(['debug'=>$valid],true),3,'/root/www/www/log/debug.log');
+
+/*if (!$valid) {
+	http_response_code(404);
+	header('Location: /root/www/www/error_page/404.php');
+	exit;
+}*/
+
 if ($state){
 	$population = $UStates[$state];
 }
