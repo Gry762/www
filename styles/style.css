@@ -90,4 +90,26 @@ place-items: center;
 margin-top: 5px ;
 
 }
+.modal{
+position: fixed;
+inset: 0;
+background: rgba(0,0,0,.5);
+display: flex;
+align-items: center;
+justify-content: center;
+z-index: 1000;
+}
+
+.modal[hidden] {display: none;}
+
+.modal_box{
+background: #fff;
+min-width: 300px;
+max-width: 90 vw;
+box-shadow: 0 10px 30px rba(0,0,0,.3);
+}
+
+
+.modal_box.succsess {border-top: 4px solid green;}
+.modal_box.error  {border-top: 4px solid red};
 
